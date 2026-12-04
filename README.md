@@ -56,17 +56,3 @@ python -m unittest discover -s tests -v
 ~~~
 
 The tests verify the float inverse, notebook mask arithmetic, exact byte recovery, expected quantization error, and the VAE training step.
-
-## Add the project to GitHub
-
-Create an empty repository and run these commands from the directory containing **pyproject.toml**.
-
-~~~sh
-git init -b main
-git add .
-git commit -m "Add VAE latent noising and masking experiments"
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-~~~
-
-The project includes the Python source and a sample MNIST run. Input images, downloaded model weights, datasets, and checkpoints are kept outside version control.

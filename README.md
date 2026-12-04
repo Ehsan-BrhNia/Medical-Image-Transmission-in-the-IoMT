@@ -1,6 +1,6 @@
 # Timestep-Coupled Latent Noising and Chaotic Masking
 
-**1st Ehsan Borhani Nia** · **2nd Amirhossein Zali**
+**1st Ehsan Borhani Nia - Amirhossein Zali**
 
 This repository implements two experiments from *Timestep-Coupled Latent Noising and Chaotic Masking for Medical Image Transmission in the IoMT*. It also includes a convolutional VAE that trains from scratch on MNIST and an example showing how to apply the latent operations to the trained model.
 

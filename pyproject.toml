@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iotm-latent-masking"
+version = "0.1.0"
+description = "Reconstruction and timestep-coupled latent masking experiments"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Ehsan Borhani Nia"}, {name = "Amirhossein Zali"}]
+dependencies = ["numpy>=1.26,<3", "pillow>=10", "scikit-image>=0.22", "torch>=2.5", "torchvision>=0.20"]
+
+[project.optional-dependencies]
+medical = ["diffusers>=0.33,<1", "accelerate>=1,<2", "safetensors>=0.4"]
+
+[project.scripts]
+iotm-latent = "iotm_latent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
